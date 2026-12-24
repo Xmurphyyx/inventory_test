@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="inventory_test.vcxproj" Id="aeb3a292-17ff-4f7e-b887-ad4e90bc6ede" />
+</Solution>
